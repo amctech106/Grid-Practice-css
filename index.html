@@ -1,143 +1,164 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Grid</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
 
-    <style>
-        body {
-            background-color: #edf1fa;
-            margin: 0px;
-            padding: 0px;
-            font-family: Arial, Helvetica, sans-serif;
-        }
-
-        .main {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            grid-template-rows: repeat(2, 1fr);
-            margin: 30px 50px;
-            padding: 10px;
-            gap: 15px;
-            height: calc(100vh - 108px);
-        }
-
-        .items {
-            padding: 20px;
-        }
-
-        .item1 {
-            grid-column: span 2;
-            background-color: #7541C9;
-            border-radius: 5px;
-            color: #ffff;
-        }
-
-        .item2 {
-            background-color: #49556D;
-            border-radius: 5px;
-        }
-
-        .item5 {
-            grid-column: span 2;
-            background-color: #1A202E;
-            border-radius: 5px;
-        }
-
-        .item3 {
-            grid-row: span 2;
-            background-color: #ffff;
-            border-radius: 5px;
-        }
-
-        .item4 {
-            background-color: #ffff;
-            border-radius: 5px;
-        }
-
-        .pfrofile {
-            display: flex;
-
-
-        }
-
-        .item1-image {
-            width: 30px;
-            height: 30px;
-            border-radius: 50%;
-        }
-
-        .name>p {
-            line-height: 48px;
-            margin-top: -46px;
-            margin-left: 40px
-        }
-
-        #shehzad {
-            font-weight: 500;
-
-        }
-
-        #verified {
-            font-weight: 400;
-            opacity: 50%;
-            font-size: small;
-        }
-
-        .qote{
-            position: relative;
-        }
-
-        .fa-solid{
-            position: absolute;
-            font-size: larger;
-            color: #A775F3;
-        }
-
-        .item1-text{
-            margin-top: -5px;
-        }
-
-        .item1-heading{
-            font-weight: 600;
-            line-height: 24px;
-        }
-        .item1-para{
-            font-size: small;
-            line-height: 24px;
-        }
-    </style>
-</head>
-
-<body>
+  <body>
     <div class="main">
-        <div class="item1 items">
-            <div class="profile">
-                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-                    alt="image" class="item1-image">
-                <div class="name">
-                    <p id="shehzad">Shehzad Iqbal</p>
-                    <p id="verified">Verified Graduate</p>
-                </div>
-                <!-- <div class="qote">
-                    <i class="fa-solid fa-quote-left"></i>
-                </div> -->
-
-                <div class="item1-text">
-                    <p class="item1-heading">I received a job offer mid-course, and the subjects I learned were current, if not more so, in the company I joined. I honestly feel I got every penny’s worth.</p>
-                    <p class="item1-para">"I was an EMT for many years before I joined the bootcamp. I've been looking to make a transition and have heard some people who had an amazing experience here. I signed up for the free intro course and found it incredibly fun! I enrolled shortly thereafter. The next 12 weeks was the best - and most grueling - time of my life. Since completing the course, I've successfully switched careers, working as a Software Engineer at a VR startup."</p>
-                </div>
-
-            </div>
+      <!-- Item 1 -->
+      <div class="item1 items">
+        <div class="profile">
+          <img
+            src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=387&auto=format&fit=crop"
+            alt="image"
+            class="item1-image"
+          />
+          <div class="name">
+            <p id="shehzad">Shehzad Iqbal</p>
+            <p id="verified">Verified Graduate</p>
+          </div>
         </div>
-        <div class="item2 items"> </div>
-        <div class="item3 items"> </div>
-        <div class="item4 items"> </div>
-        <div class="item5 items"> </div>
+        <div class="item1-text">
+          <p class="item1-heading">
+            I received a job offer mid-course, and the subjects I learned were
+            current, if not more so, in the company I joined. I honestly feel I
+            <br />
+            got every penny's worth.
+          </p>
+          <p class="item1-para">
+            "I was an EMT for many years before I joined the bootcamp. I've been
+            looking to make a transition and have heard some people who had an
+            amazing experience here. I signed up for the free intro course and
+            found it incredibly fun! I enrolled shortly thereafter. The next 12
+            weeks was the best - and most grueling - time of my life. Since
+            completing the course, I've successfully switched careers, working
+            as a Software Engineer at a VR startup."
+          </p>
+        </div>
+      </div>
 
-</body>
+      <!-- Item 2 -->
+      <div class="item2 items">
+        <div class="profile">
+          <img
+            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=687&auto=format&fit=crop"
+            alt="image"
+            class="item1-image"
+          />
+          <div class="name">
+            <p id="shehzad">Jonathan Walters</p>
+            <p id="verified">Verified Graduate</p>
+          </div>
+        </div>
+        <div class="item1-text">
+          <p class="item1-heading">
+            The team was very <br />
+            supportive and kept me <br />
+            motivated
+          </p>
+          <p class="item2-para">
+            "I started as a total newbie with virtually no coding skills. I now
+            work as a mobile engineer for a big company. This was one of the
+            best investments I've made in myself."
+          </p>
+        </div>
+      </div>
 
+      <!-- Item 3 -->
+      <div class="item3 items">
+        <div class="profile">
+          <img
+            src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=687&auto=format&fit=crop"
+            alt="image"
+            class="item1-image"
+          />
+          <div class="name">
+            <p id="shehzad">Kira Whittle</p>
+            <p id="verified">Verified Graduate</p>
+          </div>
+        </div>
+        <div class="item1-text">
+          <p class="item1-heading">
+            Such a life-changing experience. Highly recommended!
+          </p>
+          <p class="item3-para">
+            "Before joining the bootcamp, I've never written a line of code. I
+            needed some structure from professionals who can help me learn
+            programming step by step. I was encouraged to enroll by a former
+            student of theirs who can only say wonderful things about the
+            program. The entire curriculum and staff did not disappoint. They
+            were very hands-on and I never had to wait long for assistance. The
+            agile team project, in particular, was outstanding. It took my
+            learning to the next level in a way that no tutorial could ever
+            have. In fact, I've often referred to it during interviews as an
+            example of my development experience. It certainly helped me land a
+            job as a full-stack developer after receiving multiple offers. 100%
+            recommend!"
+          </p>
+        </div>
+      </div>
+
+      <!-- Item 4 -->
+      <div class="item4 items">
+        <div class="profile">
+          <img
+            src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=688&auto=format&fit=crop"
+            alt="image"
+            class="item1-image"
+          />
+          <div class="name">
+            <p id="shehzad">Jeanette Harmon</p>
+            <p id="verified">Verified Graduate</p>
+          </div>
+        </div>
+        <div class="item1-text">
+          <p class="item1-heading">
+            An overall wonderful and rewarding experience
+          </p>
+          <p class="item4-para">
+            "Thank you for the wonderful experience! I now have a job I really
+            enjoy, and make a good living while doing something I love."
+          </p>
+        </div>
+      </div>
+
+      <!-- Item 5 -->
+      <div class="item5 items">
+        <div class="profile">
+          <img
+            src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=688&auto=format&fit=crop"
+            alt="image"
+            class="item1-image"
+          />
+          <div class="name">
+            <p id="shehzad">Patrick Abrams</p>
+            <p id="verified">Verified Graduate</p>
+          </div>
+        </div>
+        <div class="item1-text">
+          <p class="item1-heading">
+            Awesome teaching support from TAs who did the bootcamp themselves.
+            Getting guidance from them and learning from their experiences was
+            easy.
+          </p>
+          <p class="item4-para">
+            "The staff seem genuinely concerned about my progress which I find
+            really refreshing. The program gave me the confidence necessary to
+            be able to go out in the world and present myself as a capable
+            junior developer. The standard is above the rest. You will get the
+            personal attention you need from an incredible community of smart
+            and amazing people."
+          </p>
+        </div>
+      </div>
+    </div>
+  </body>
 </html>
